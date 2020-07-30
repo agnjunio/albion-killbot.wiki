@@ -26,3 +26,43 @@ Examples:
 !track guild Black River
 !track guild Blue Army
 ```
+
+### !untrack [player/guild/alliance] <name>
+
+Stops tracking a given player/guild/alliance. Follows the same syntax of `!track` command.
+
+Examples: 
+```
+!untrack player Anjek
+!untrack player MyPlayer
+!untrack guild Black River
+!untrack guild Blue Army
+```
+
+### !list
+
+List the players/guilds/alliances that the bot is currently tracking.
+
+### !mode [text/image]
+
+> Default: text
+
+Changes the output of kills in the killboard.
+To change to image, type: `!mode image`
+
+### !dailyranking [on/off/daily]
+
+> Default: off.
+
+Changes the frequency of Daily PvP Fame Ranking.
+The options are:
+* on: Show daily ranking every X minutes (currently 30 minutes)
+* daily: Show daily ranking only once per day
+* off: Disable daily ranking
+
+Examples
+```
+!dailyranking on
+!dailyranking off
+!dailyranking daily
+```
