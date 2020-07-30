@@ -1,4 +1,4 @@
 Welcome to the albion-killbot wiki!
 
 
-- [Commands](Command List)
+- [Commands](https://github.com/agnjunio/albion-killbot/wiki/Command-List)
