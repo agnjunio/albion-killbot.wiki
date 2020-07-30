@@ -1,4 +1,4 @@
 Welcome to the albion-killbot wiki!
 
 
-- Command List
+- [Commands](Command List)
