@@ -11,6 +11,22 @@ Examples:
 !channel #killboard
 ```
 
+If you want to send your notifications to different channels, simply set their categories manually.
+
+Categories are:
+
+* **general**: Any message not related to other categories. Default category.
+* **events**: Kills and Deaths of tracked entities.
+* **battles**: Battles between guilds and alliances.
+* **rankings**: Monthly guild rankings and Daily PvP rankings.
+
+```
+!channel #killboard events
+!channel #rankings rankings
+!channel #battles battles
+!channel #announcements general
+```
+
 ### !track [player/guild/alliance] <name>
 
 Tracks a given player, guild or alliance. When events happen to these, the bot will announce the kill. 
