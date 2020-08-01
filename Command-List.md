@@ -66,7 +66,7 @@ List the players/guilds/alliances that the bot is currently tracking.
 Changes the output of kills in the killboard.
 To change to image, type: `!mode image`
 
-### !dailyranking [on/off/daily]
+### !dailyranking [on/off/daily/show]
 
 > Default: off.
 
@@ -75,6 +75,7 @@ The options are:
 * on: Show daily ranking every X minutes (currently 30 minutes)
 * daily: Show daily ranking only once per day
 * off: Disable daily ranking
+* show: Shows the current ranking once for test purposes.
 
 Examples
 ```
