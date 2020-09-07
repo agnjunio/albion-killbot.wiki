@@ -14,6 +14,8 @@ I usually do that creating a role for Bots.
 
 ### Set up your channel(s)
 
+> IMPORTANT: In order to be able to send commands, you need at least the Admin permission on your discord server. Otherwise, the bot will ignore your commands.
+
 The bot needs to know which channel or channels to send it's notifications.
 You need at least the general category set up:
 ```
