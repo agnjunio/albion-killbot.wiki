@@ -33,7 +33,6 @@ Tracks a given player, guild or alliance. When events happen to these, the bot w
 
 If you track a guild. It will also show the Monthly Rankings for that guild.
 
-> Tracking of alliances is disabled in official bot, because we cannot handle the spam in our free tier servers.
 
 Examples: 
 ```
@@ -41,6 +40,13 @@ Examples:
 !track player MyPlayer
 !track guild Black River
 !track guild Blue Army
+```
+
+> Tracking of alliances is disabled in free bot, because we cannot handle the spam in our free tier servers.
+For alliances, you need to provide the alliance id instead of name. That is because the search method does not return alliances. You can discover a alliance id in the url of the killboard page for that given alliance. Untrack still works by name.
+
+```
+!track alliance Jvdl24r_RTOzadRumRroDw
 ```
 
 ### !untrack [player/guild/alliance] <name>
