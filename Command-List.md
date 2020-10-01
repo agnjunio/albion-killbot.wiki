@@ -59,6 +59,7 @@ Examples:
 !untrack player MyPlayer
 !untrack guild Black River
 !untrack guild Blue Army
+!untrack alliance ARCH
 ```
 
 ### !list
