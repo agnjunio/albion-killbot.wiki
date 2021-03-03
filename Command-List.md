@@ -44,6 +44,43 @@ Possible settings:
 
 ***
 
+### !language [lang]
+> Default: en
+
+Sets the bot language for text messages. The list of implemented languages can be found [here](https://github.com/agnjunio/albion-killbot/tree/main/locales).
+
+***
+
+### !list
+List the players/guilds/alliances that the bot is currently tracking.
+
+***
+
+### !mode <text/image>
+> Default: image
+
+Changes the output of kills in the killboard. To change to text, type: `!mode text`
+
+***
+
+### !ranking
+
+Show the guild ranking for each guild you track. It is based on data collected on Albion Servers, so it can have inconsistencies.
+
+***
+
+### !subscription <activate/deactivate>
+* No parameter: Shows the current state of your subscription if you are on Premium Bot. 
+* activate: Tries to connect with your Patreon account and check if you have an active pledge.
+* deactivate: Remove your subscription so you can configure it on another server.
+
+***
+
+### !test
+Test bot permissions in the channels that were specified with `!channel`. It does not test attachment permission for image kills.
+
+***
+
 ### !track [player/guild/alliance] <name>
 Tracks a given player, guild or alliance. When events happen to these, the bot will announce the kill. 
 If you track a guild. It will also show the Monthly Rankings for that guild.
@@ -72,15 +109,3 @@ Examples:
 !untrack guild Blue Army
 !untrack alliance ARCH
 ```
-
-***
-
-### !list
-List the players/guilds/alliances that the bot is currently tracking.
-
-***
-
-### !mode <text/image>
-> Default: image
-Changes the output of kills in the killboard.
-To change to text, type: `!mode text`
