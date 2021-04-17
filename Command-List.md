@@ -63,6 +63,13 @@ Changes the output of kills in the killboard. To change to text, type: `!mode te
 
 ***
 
+### !prefix [prefix]
+> Default: !
+
+Changes the bot prefix. **Be warned** once the prefix is changed, the bot will stop receiving commands from ! prefix unless you restore it!
+
+***
+
 ### !ranking
 
 Show the guild ranking for each guild you track. It is based on data collected on Albion Servers, so it can have inconsistencies.
