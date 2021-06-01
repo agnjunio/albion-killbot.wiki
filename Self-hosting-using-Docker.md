@@ -39,7 +39,7 @@ services:
       - 5672
 ```
 
-In a docker shell, cd to the directory containing the file, and run:
+3. In a docker shell, cd to the directory containing the file, and run:
 
 ```
 docker-compose up
