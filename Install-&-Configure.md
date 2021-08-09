@@ -1,3 +1,7 @@
+## Link your Patreon account to your Discord account
+
+This step is done inside patreon. Check [this link](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role#h_21f22930-84c5-4950-b6b1-3e83312f66dc) for details on how to do that.
+
 ## Invite it to your server
 
 Bot invitation is closed for now. PM Anjek#3632 on Discord for premium subscription details.
@@ -10,6 +14,12 @@ Make sure the bot have the following permissions:
 - Embed Links
 
 I usually do that creating a role for Bots with these permissions.
+
+## Activate your subscription
+
+Once the bot is in your server, you can use the following command: `!subscription activate`. This will promp the bot to check in the patreon list and verify the link to your Discord user.
+
+If your subscription is running, the bot will answer with a confirmation message. Congratulations! You can now use all of Albion Killbot's commands!
 
 ## Set up your channel(s)
 
