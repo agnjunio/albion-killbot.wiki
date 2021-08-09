@@ -4,7 +4,7 @@ This step is done inside patreon. Check [this link](https://support.patreon.com/
 
 ## Invite it to your server
 
-Bot invitation is closed for now. PM Anjek#3632 on Discord for premium subscription details.
+Bot invitation is closed for now. PM Anjek#3632 on Discord for premium subscription details, or check the `#premium-support` pinned messages for the invite link.
 
 Make sure the bot have the following permissions:
 
