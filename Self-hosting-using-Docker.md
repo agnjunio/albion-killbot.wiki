@@ -8,7 +8,7 @@ To deploy the bot using the Docker engine, you need to have it installed
 ## Steps
 
 1. Create a discord application in https://discord.com/developers/ and get the DISCORD_TOKEN
-2. Download this [`docker-compose.yml`](https://github.com/black-river-gaming/albion-killbot/raw/main/docker-compose.yml) file and put it anywhere to setup the needed images
+2. Download this [`docker-compose.yml`](https://github.com/black-river-gaming/albion-killbot/raw/main/devenv/docker-compose.yml) file and put it anywhere to setup the needed images
 3. In a docker shell, cd to the directory containing the file, and run:
 
 ```
