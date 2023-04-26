@@ -6,7 +6,11 @@ Please join our Discord server for further questions: https://discord.gg/56AExWh
 
 ## Free version
 
-You can go to https://albion-killbot.com/ and have up to 5 player slots to track. You can also buy a premium subscription to expand a guild slot and 10 player slots.
+You can go to https://albion-killbot.com/ and have up to 5 free player slots to track and receive notifications.
+
+## Premium version
+
+You can go to https://albion-killbot.com/premium to buy a premium subscription to expand a guild slot and 10 player slots.
 
 ## Deploy your own version
 
