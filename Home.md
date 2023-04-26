@@ -20,7 +20,7 @@ This project is open-source and can be hosted by anyone who has some knowledge o
 
 ## **Bot says it's tracking but nothing shows up**
 Could be a lot of reasons:
-- Channel isn't configured (Test with `!test` command)
+- Channel isn't configured (Go to dashboard -> Settings -> Kills/Deaths -> Channel to configure)
 - Bot does not have permission to send text or attachments
 - Albion server has a delay to send kill notification, so it takes a while (Something about 5 to 15 minutes)
 - Kills that are worth 0 Fame are ignored
