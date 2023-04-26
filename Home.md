@@ -6,7 +6,7 @@ Please join our Discord server for further questions: https://discord.gg/56AExWh
 
 ## Free version
 
-> Since we are quite overloaded, the Free Version of the bot isn't accepting new tracking queries. If you wish to join our Premium server, please contact us in the Discord server.
+You can go to https://albion-killbot.com/ and have up to 5 player slots to track. You can also buy a premium subscription to expand a guild slot and 10 player slots.
 
 ## Deploy your own version
 
