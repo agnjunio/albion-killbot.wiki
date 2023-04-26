@@ -12,3 +12,12 @@ You can go to https://albion-killbot.com/ and have up to 5 player slots to track
 
 This project is open-source and can be hosted by anyone who has some knowledge of programming. You can either self-host the bot using the source code directly (which you have to set-up manually), or you can deploy our [docker version](https://github.com/agnjunio/albion-killbot/wiki/Self-hosting-using-Docker).
 
+### Troubleshooting
+
+## **Bot says it's tracking but nothing shows up**
+Could be a lot of reasons:
+- Channel isn't configured (Test with `!test` command)
+- Bot does not have permission to send text or attachments
+- Albion server has a delay to send kill notification, so it takes a while (Something about 5 to 15 minutes)
+- Kills that are worth 0 Fame are ignored
+- Something is really broke. In this case call me on Discord and we'll see how to fix it
